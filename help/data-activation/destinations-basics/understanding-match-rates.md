@@ -41,6 +41,6 @@ ht-degree: 0%
 
 In diesem Video erfahren Sie, wie Übereinstimmungsraten in Adobe Audience Manager aussehen, was sie sind und wie sie berechnet werden. Außerdem lernen Sie einige Best Practices sowie die Ursachen für eine niedrige Übereinstimmungsrate kennen.
 
->[!VIDEO](https://video.tv.adobe.com/v/29830/?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3507456/?captions=ger&quality=12)
 
 Weitere Informationen finden Sie in der [Dokumentation](https://experienceleague.adobe.com/docs/audience-manager/user-guide/features/addressable-audiences.html?lang=de).

@@ -21,7 +21,7 @@ ht-degree: 0%
 
 Verwenden Sie das BAAAM-Tool in Audience Manager, um eine große Anzahl von Segmenten zu erstellen und zu verwalten, diese in Ordnern abzulegen, der Segmentregel Eigenschaften hinzuzufügen, sie Zielen zuzuordnen usw.
 
->[!VIDEO](https://video.tv.adobe.com/v/39148/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507502/?captions=ger&quality=12&learn=on)
 
 >[!IMPORTANT]
 >

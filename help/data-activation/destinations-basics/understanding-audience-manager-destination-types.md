@@ -41,7 +41,7 @@ ht-degree: 0%
 
 Dieses Video führt Sie durch die verschiedenen Zieltypen in Adobe Audience Manager und zeigt Beispiele dafür, wann Sie die einzelnen Typen verwenden würden.
 
->[!VIDEO](https://video.tv.adobe.com/v/29839/?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3507795/?captions=ger&quality=12)
 
 Eine Liste der verfügbaren Server-zu-Server-Zielpartner finden Sie in der Dokumentation zu [Audience Manager Device-based Destinations](https://experienceleague.adobe.com/docs/audience-manager/user-guide/features/destinations/device-based/device-based-destinations-list.html?lang=de).
 
