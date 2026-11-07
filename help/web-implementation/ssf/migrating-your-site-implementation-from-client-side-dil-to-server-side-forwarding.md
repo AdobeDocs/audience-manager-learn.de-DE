@@ -141,7 +141,7 @@ Sehen Sie sich das folgende Video an, um zu erfahren, wie Sie Implementierungsop
 
 Bisher haben wir in diesem Tutorial unsere gesamte Zeit darauf verwendet, den Code von Client-seitigem DIL-Code zur Server-seitigen Weiterleitung zu wechseln. Das ist gut so, weil es der schwierigere Teil ist. Dieser Abschnitt, obwohl Sie sehen werden, ist super einfach, ist genauso wichtig wie die Aktualisierung des Codes. In diesem Video erfahren Sie, wie Sie den Umschalter umkehren, der die tatsächliche Weiterleitung von Daten von Analytics an Audience Manager ermöglicht.
 
->[!VIDEO](https://video.tv.adobe.com/v/26355/?quality-12)
+>[!VIDEO](https://video.tv.adobe.com/v/3507524/?captions=ger&quality-12)
 
 **HINWEIS:** Wie im Video erklärt, denken Sie daran, dass es bis zu 4 Stunden dauern wird, bis die Aktivierung der Weiterleitung vollständig im Experience Cloud-Backend implementiert ist.
 
@@ -222,7 +222,7 @@ Aufgrund dieser Dinge kann es etwas kompliziert werden. Die besten Dinge, die ic
 
 Wenn Sie keine Server-seitige Weiterleitung von Daten von [!DNL Analytics] an Audience Manager durchführen, gibt es wirklich keine Antwort auf das [!DNL Analytics] Beacon (außer einem 2x2 Pixel). Wenn Sie jedoch Server-seitige Weiterleitung durchführen, können Sie in der [!DNL Analytics] Anfrage und Antwort Elemente überprüfen, die Ihnen mitteilen, dass [!DNL Analytics] ordnungsgemäß mit Audience Manager kommuniziert, den Treffer weiterleitet und eine Antwort erhält.
 
->[!VIDEO](https://video.tv.adobe.com/v/26359/?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3507424/?captions=ger&quality=12)
 
 >[!WARNING]
 >

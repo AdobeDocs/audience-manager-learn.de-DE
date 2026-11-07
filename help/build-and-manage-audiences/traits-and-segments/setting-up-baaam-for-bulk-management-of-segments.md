@@ -19,4 +19,4 @@ ht-degree: 0%
 
 Erfahren Sie mehr über BAAAM, das Tool für die Massenverwaltung von Eigenschaften und Segmenten in Audience Manager, einschließlich der Einrichtung für die Einsatzbereitschaft.
 
->[!VIDEO](https://video.tv.adobe.com/v/39141/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507379/?captions=ger&quality=12&learn=on)

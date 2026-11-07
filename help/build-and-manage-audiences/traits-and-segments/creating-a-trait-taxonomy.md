@@ -35,4 +35,4 @@ ht-degree: 0%
 
 Tipps zum Erstellen von Ordnerstrukturen, die Ihre Eigenschaften in Audience Manager enthalten.
 
->[!VIDEO](https://video.tv.adobe.com/v/40266/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507677/?captions=ger&quality=12&learn=on)

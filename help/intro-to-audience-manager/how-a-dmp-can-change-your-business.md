@@ -46,4 +46,4 @@ ht-degree: 0%
 
 In dieser Sitzung erläutern wir, was ein DMP ist, und präsentieren einige Fallstudien aus der Praxis, bei denen Kunden erstaunliche Renditen erzielen konnten - von effizienteren Medienkäufen bis hin zu deutlich höheren Konversionen.
 
->[!VIDEO](https://video.tv.adobe.com/v/29770/?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3507560/?captions=ger&quality=12)
